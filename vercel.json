@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/app", "destination": "/app/", "permanent": true },
-    { "source": "/resto", "destination": "/resto/", "permanent": true }
+    { "source": "/resto", "destination": "/resto/", "permanent": true },
+    { "source": "/livreur", "destination": "/livreur/", "permanent": true }
   ],
   "headers": [
     {

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Deviens livreur DropBy · UBMA Annaba</title>
+<meta name="description" content="Inscris-toi comme livreur DropBy : livre des repas aux étudiants de l'UBMA avec ta voiture, entre deux cours.">
+<meta name="theme-color" content="#03130D">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.dropby.study/livreur/">
+<meta property="og:title" content="Deviens livreur DropBy">
+<meta property="og:description" content="Livre entre deux cours avec ta voiture. 100 % de tes frais de livraison le premier mois.">
+<meta property="og:image" content="https://www.dropby.study/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#03130D;--tx:#EEF6F0;--mu:rgba(238,246,240,.62);--mint:#3DDC97;--line:rgba(255,255,255,.1);--card:rgba(255,255,255,.045);--err:#FF8A78;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#03130D}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-feature-settings:"cv11","ss01","ss03";letter-spacing:-.006em;color:var(--tx);background:radial-gradient(90% 60% at 85% 0%,#15744C 0%,rgba(21,116,76,0) 70%),linear-gradient(180deg,#0B4A31 0%,#062A1D 40%,#03130D 100%) fixed;-webkit-font-smoothing:antialiased}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;letter-spacing:0}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
+a{color:var(--mint)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1080px;margin:0 auto;padding:18px 20px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Sora,Inter,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.03em}
+.brand img{width:34px;height:34px;border-radius:10px}
+.lang{display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px var(--line)}
+.lang button{all:unset;cursor:pointer;padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:600;color:var(--mu)}
+.lang button[aria-pressed=true]{background:var(--mint);color:#03130D}
+.wrap{max-width:1080px;margin:0 auto;padding:12px 20px 60px;display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:start}
+.hero{position:sticky;top:24px;padding-top:28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(61,220,151,.22)}
+[dir=rtl] .eyebrow{letter-spacing:0}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(34px,4.6vw,56px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 18px;font-weight:700}
+[dir=rtl] h1{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;line-height:1.3}
+h1 em{font-style:normal;color:var(--mint)}
+.lead{font-size:17px;line-height:1.6;color:var(--mu);margin:0 0 28px;max-width:38ch;font-weight:400}
+.perks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.perks li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5;font-weight:450;color:rgba(238,246,240,.9)}
+.perks svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--mint)}
+.need{margin-top:28px;padding:18px 20px;border-radius:20px;background:rgba(61,220,151,.08);box-shadow:inset 0 0 0 1px rgba(61,220,151,.3)}
+.need b{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mint);margin-bottom:8px}
+[dir=rtl] .need b{letter-spacing:0}
+.need p{margin:0;font-size:14.5px;line-height:1.6;color:rgba(238,246,240,.88)}
+.card{position:relative;padding:28px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.035));box-shadow:inset 0 0 0 1px var(--line),0 50px 100px -50px rgba(0,0,0,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.steps{display:flex;gap:8px;margin-bottom:22px}
+.steps span{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden}
+.steps span.on{background:var(--mint)}
+h2{font-family:Sora,Inter,sans-serif;font-size:22px;font-weight:600;letter-spacing:-.03em;margin:0 0 6px}
+[dir=rtl] h2{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;letter-spacing:0}
+.sub{color:var(--mu);font-size:14px;line-height:1.55;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:grid;gap:7px}
+.f.full{grid-column:1/-1}
+label.l{font-size:13px;font-weight:500;color:rgba(238,246,240,.78)}
+label.l small{color:rgba(238,246,240,.45);font-weight:400}
+input[type=text],input[type=tel],input[type=email],select{width:100%;padding:14px 15px;border-radius:14px;border:0;outline:0;background:rgba(0,0,0,.28);color:#fff;font:inherit;font-size:16px;font-weight:400;letter-spacing:-.01em;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s}
+input:focus,select:focus{box-shadow:inset 0 0 0 2px var(--mint)}
+input::placeholder{color:rgba(238,246,240,.35)}
+select option{color:#000}
+.bad input,.bad select,.bad .up{box-shadow:inset 0 0 0 2px var(--err)!important}
+.hint{font-size:12.5px;color:var(--err);min-height:0}
+.ups{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.up{position:relative;display:grid;place-items:center;text-align:center;gap:8px;min-height:150px;padding:16px;border-radius:18px;background:rgba(0,0,0,.22);box-shadow:inset 0 0 0 1.5px rgba(61,220,151,.35);cursor:pointer;overflow:hidden;transition:background .2s,transform .2s}
+.up:hover{background:rgba(61,220,151,.08)}
+.up input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.up svg{width:30px;height:30px;color:var(--mint)}
+.up b{font-size:14px;font-weight:600}
+.up small{font-size:12.5px;color:var(--mu)}
+.up img.pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.up.has:after{content:"✓";position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:#03130D;font-weight:800;font-size:14px}
+[dir=rtl] .up.has:after{right:auto;left:10px}
+.up.has .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 9px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:12.5px;font-weight:600}
+.chk{display:flex;gap:11px;align-items:flex-start;font-size:13.5px;line-height:1.5;cursor:pointer;color:rgba(238,246,240,.85)}
+.chk input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--mint)}
+.bad.chk{color:var(--err)}
+.btn{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;border-radius:999px;background:var(--mint);color:#03130D;font-weight:600;font-size:15px;letter-spacing:-.01em;cursor:pointer;transition:transform .2s var(--ease),filter .2s;box-shadow:0 18px 40px -18px rgba(61,220,151,.8)}
+.btn:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.55;cursor:wait;transform:none}
+.btn.ghost{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1px var(--line)}
+.err{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,107,87,.12);color:var(--err);font-size:14px;line-height:1.45}
+.pin{display:flex;gap:8px;justify-content:center;margin:8px 0 18px;direction:ltr}
+.pin input{width:48px;height:58px;text-align:center;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;padding:0;border-radius:14px}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid rgba(3,19,13,.3);border-top-color:#03130D;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.done{text-align:center;padding:10px 0}
+.done .ok{width:84px;height:84px;margin:6px auto 18px;border-radius:50%;display:grid;place-items:center;background:rgba(61,220,151,.14);box-shadow:0 0 0 10px rgba(61,220,151,.07)}
+.done .ok svg{width:40px;height:40px;color:var(--mint)}
+.done p{color:var(--mu);font-size:15px;line-height:1.65;margin:0 auto 12px;max-width:40ch}
+.done b{font-weight:600;color:var(--tx)}
+.prog{height:6px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:18px 0 8px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0E7A4F,var(--mint));transition:width .4s var(--ease)}
+.note{font-size:12.5px;color:var(--mu);line-height:1.5;margin:14px 0 0;text-align:center}
+.rise{animation:rise .6s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.foot{max-width:1080px;margin:0 auto;padding:0 20px 40px;color:var(--mu);font-size:13px;display:flex;gap:18px;flex-wrap:wrap}
+.foot a{color:var(--mu)}
+@media (max-width:860px){.wrap{grid-template-columns:1fr;gap:26px}.hero{position:static;padding-top:6px}.lead{margin-bottom:18px}.need{margin-top:20px}}
+@media (max-width:520px){.card{padding:20px;border-radius:22px}.grid,.ups{grid-template-columns:1fr}.up{min-height:128px}.pin input{width:42px;height:52px}h1{margin-top:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/favicon.svg" alt="">DropBy</a>
+  <div class="lang" role="group" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="ar">عربي</button><button type="button" data-l="en">EN</button></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><i></i><span data-t="eyebrow"></span></span>
+    <h1 data-t="h1" data-html></h1>
+    <p class="lead" data-t="lead"></p>
+    <ul class="perks">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p1"></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p2"></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p3"></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-t="p4"></span></li>
+    </ul>
+    <div class="need"><b data-t="needT"></b><p data-t="need"></p></div>
+  </section>
+  <section class="card" aria-live="polite">
+    <div class="steps" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div id="view"></div>
+  </section>
+</main>
+<footer class="foot"><a href="/" data-t="home"></a><a href="/conditions/" data-t="terms"></a><a href="/confidentialite/" data-t="privacy"></a><a href="mailto:contact.dropby@gmail.com">contact.dropby@gmail.com</a></footer>
+<script>
+(function(){
+var SB={url:"https://jbyfbjhchgvezkwfbpmi.supabase.co",key:"sb_publishable_UbhJ2ZF70KqDaBph6Pnvuw_kvyZsuBx"};
+var T={
+fr:{eyebrow:"Livreurs DropBy · UBMA",h1:"Livre entre deux cours, <em>avec ta voiture.</em>",lead:"Tu passes déjà devant les restaurants ? Récupère un repas et remets-le à un étudiant sur le campus. Payé en espèces, à chaque livraison.",
+p1:"100 à 150 DA par livraison, payés sur place",p2:"Le premier mois, tu gardes 100 % de tes frais",p3:"Tu acceptes seulement les commandes qui t'arrangent",p4:"Le client te paie à la remise, tu paies le restaurant",
+needT:"Pour commencer",need:"Pour le lancement, on prend seulement les livreurs avec une voiture. Il te faut un permis de conduire valide et ta carte d'étudiant UBMA.",
+s1:"Ton dossier",s1d:"2 minutes. On vérifie ton permis avant de valider ton compte.",name:"Nom et prénom",phone:"Téléphone",email:"Email",emailH:"(on t'envoie un code)",campus:"Campus",car:"Ta voiture",carP:"Ex. Clio 4 grise",plate:"Plaque",plateH:"(facultatif)",
+lic:"Permis de conduire",licS:"Photo du recto, bien lisible",sid:"Carte d'étudiant",sidS:"Photo nette, nom visible",change:"Changer",
+c1:"J'ai une voiture et un permis de conduire valide.",c2:"J'accepte les <a href=\"/conditions/\" target=\"_blank\">conditions</a> et la <a href=\"/confidentialite/\" target=\"_blank\">politique de confidentialité</a>.",
+go:"Recevoir mon code",s2:"Vérifie ton email",s2d:"On a envoyé un code à 6 chiffres à",spam:"Pas reçu ? Regarde dans tes spams (courrier indésirable).",resend:"Renvoyer le code",resendIn:"Renvoyer dans",back:"Modifier mes infos",verify:"Valider",
+s3:"Envoi de ton dossier",up1:"Envoi du permis…",up2:"Envoi de la carte d'étudiant…",up3:"Enregistrement…",
+dn:"Dossier envoyé !",dnd:"On vérifie ton permis et ta carte d'étudiant, en général en moins de 24 h. On te contacte au",dn2:"L'appli DropBy arrive très bientôt sur l'App Store et Google Play. Tu te connecteras avec cet email :",dnA:"Ton compte livreur est déjà validé.",
+home:"Accueil",terms:"Conditions",privacy:"Confidentialité",
+eName:"Écris ton nom et ton prénom.",ePhone:"Numéro algérien : 05, 06 ou 07 + 8 chiffres.",eEmail:"Email non valide.",eCar:"Indique ta voiture.",eLic:"Ajoute la photo de ton permis.",eSid:"Ajoute la photo de ta carte d'étudiant.",eChk:"Coche les deux cases.",
+eUsed:"Ce numéro est déjà utilisé par un autre compte.",eRate:"Trop de demandes. Attends une minute puis réessaie.",eNet:"Problème de connexion. Réessaie.",eCode:"Code incorrect ou expiré.",eRole:"Ce compte ne peut pas devenir livreur (compte restaurant ou admin). Utilise un autre email.",eSusp:"Ce compte est suspendu. Écris-nous à contact.dropby@gmail.com.",eBig:"Photo trop lourde (max 6 Mo).",eUp:"L'envoi des photos a échoué. Réessaie.",
+or:"ou"},
+ar:{eyebrow:"موصّلين DropBy · جامعة عنابة",h1:"وصّل بين زوج كورات، <em>بطونوبيلك.</em>",lead:"راك تفوت قدام الريسطوراتوات ؟ دّي ماكلة وسلّمها لطالب في الجامعة. تتخلّص كاش، في كل توصيلة.",
+p1:"من 100 حتى 150 دج في كل توصيلة، تتخلّص في بلاصتها",p2:"الشهر الأول، تخلّي 100% من حقّ التوصيل",p3:"تقبل غير الكوموند اللي تناسبك",p4:"الكليان يخلّصك وقت التسليم، وانت تخلّص الريسطورا",
+needT:"باش تبدا",need:"في البداية، ناخذو غير الموصّلين اللي عندهم طونوبيل. لازم بيرمي صالح وكارت الطالب تاع جامعة عنابة.",
+s1:"الملف تاعك",s1d:"دقيقتين برك. نشوفو البيرمي قبل ما نفعّلو الحساب.",name:"الاسم واللقب",phone:"رقم التيليفون",email:"الإيميل",emailH:"(نبعثولك كود)",campus:"الجامعة",car:"الطونوبيل تاعك",carP:"مثلاً: Clio 4 رمادية",plate:"الماتريكول",plateH:"(اختياري)",
+lic:"البيرمي",licS:"تصويرة الوجه، واضحة",sid:"كارت الطالب",sidS:"تصويرة واضحة، الاسم باين",change:"بدّل",
+c1:"عندي طونوبيل وبيرمي صالح.",c2:"نقبل <a href=\"/conditions/\" target=\"_blank\">الشروط</a> و<a href=\"/confidentialite/\" target=\"_blank\">سياسة الخصوصية</a>.",
+go:"ابعثولي الكود",s2:"شوف الإيميل تاعك",s2d:"بعثنا كود من 6 أرقام لـ",spam:"ما وصلكش ؟ شوف في السبام (Spam).",resend:"عاود ابعث الكود",resendIn:"عاود ابعث بعد",back:"بدّل المعلومات",verify:"تأكيد",
+s3:"راهو يتبعث الملف",up1:"راهو يتبعث البيرمي…",up2:"راهي تتبعث كارت الطالب…",up3:"التسجيل…",
+dn:"الملف تبعث !",dnd:"نشوفو البيرمي وكارت الطالب، عادةً في أقل من 24 ساعة. نعيطولك على",dn2:"تطبيق DropBy جاي قريب في App Store و Google Play. تدخل بهذا الإيميل :",dnA:"الحساب تاعك كموصّل مفعّل ديجا.",
+home:"الرئيسية",terms:"الشروط",privacy:"الخصوصية",
+eName:"اكتب الاسم واللقب.",ePhone:"رقم جزائري : 05، 06 ولا 07 + 8 أرقام.",eEmail:"الإيميل ماشي صحيح.",eCar:"قول واش من طونوبيل.",eLic:"زيد تصويرة البيرمي.",eSid:"زيد تصويرة كارت الطالب.",eChk:"علّم على الزوج خانات.",
+eUsed:"هاد الرقم مستعمل في حساب آخر.",eRate:"بزاف تاع الطلبات. استنى دقيقة وعاود.",eNet:"مشكل في الكونيكسيون. عاود.",eCode:"الكود غالط ولا فات وقتو.",eRole:"هاد الحساب ما يقدرش يولّي موصّل (حساب ريسطورا ولا أدمين). استعمل إيميل آخر.",eSusp:"هاد الحساب موقّف. ابعثلنا لـ contact.dropby@gmail.com.",eBig:"التصويرة ثقيلة بزاف (6 ميغا ماكسيموم).",eUp:"التصاور ما تبعثوش. عاود.",
+or:"ولا"},
+en:{eyebrow:"DropBy delivery guys · UBMA",h1:"Deliver between classes, <em>with your car.</em>",lead:"Already driving past the restaurants? Pick up a meal and hand it to a student on campus. Paid in cash, every delivery.",
+p1:"100 to 150 DA per delivery, paid on the spot",p2:"First month: you keep 100% of your fees",p3:"Only accept the orders that suit you",p4:"The customer pays you at hand-over, you pay the restaurant",
+needT:"To get started",need:"For the launch we only take delivery guys with a car. You need a valid driving licence and your UBMA student card.",
+s1:"Your application",s1d:"2 minutes. We check your licence before approving your account.",name:"Full name",phone:"Phone",email:"Email",emailH:"(we send you a code)",campus:"Campus",car:"Your car",carP:"E.g. grey Clio 4",plate:"Plate",plateH:"(optional)",
+lic:"Driving licence",licS:"Photo of the front, easy to read",sid:"Student card",sidS:"Sharp photo, name visible",change:"Change",
+c1:"I have a car and a valid driving licence.",c2:"I accept the <a href=\"/conditions/\" target=\"_blank\">terms</a> and the <a href=\"/confidentialite/\" target=\"_blank\">privacy policy</a>.",
+go:"Get my code",s2:"Check your email",s2d:"We sent a 6-digit code to",spam:"Nothing? Look in your spam (junk) folder.",resend:"Resend the code",resendIn:"Resend in",back:"Edit my details",verify:"Confirm",
+s3:"Sending your application",up1:"Sending your licence…",up2:"Sending your student card…",up3:"Saving…",
+dn:"Application sent!",dnd:"We check your licence and student card, usually within 24 h. We'll call you on",dn2:"The DropBy app is coming very soon to the App Store and Google Play. You'll log in with this email:",dnA:"Your delivery account is already approved.",
+home:"Home",terms:"Terms",privacy:"Privacy",
+eName:"Write your first and last name.",ePhone:"Algerian number: 05, 06 or 07 + 8 digits.",eEmail:"Invalid email.",eCar:"Tell us your car.",eLic:"Add the photo of your licence.",eSid:"Add the photo of your student card.",eChk:"Tick both boxes.",
+eUsed:"This number is already used by another account.",eRate:"Too many requests. Wait a minute and try again.",eNet:"Connection problem. Try again.",eCode:"Wrong or expired code.",eRole:"This account can't become a delivery guy (restaurant or admin account). Use another email.",eSusp:"This account is suspended. Write to contact.dropby@gmail.com.",eBig:"Photo too large (6 MB max).",eUp:"Sending the photos failed. Try again.",
+or:"or"}};
+var L="fr";try{var s=localStorage.getItem("dropByLocale");if(T[s])L=s}catch(e){}
+if(/[?&]lang=(fr|ar|en)/.test(location.search))L=RegExp.$1;
+function t(k){return(T[L]||T.fr)[k]||T.fr[k]||k}
+var $=function(s,r){return(r||document).querySelector(s)},view=$("#view");
+var F={name:"",phone:"",email:"",campus:"Sidi Amar",car:"",plate:"",lic:null,sid:null,c1:false,c2:false},S={step:1,sess:null,cool:0,timer:0,busy:false};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function normPhone(p){var d=String(p||"").replace(/\D/g,"");if(d.indexOf("213")===0)d="0"+d.slice(3);return/^0[567]\d{8}$/.test(d)?d:null}
+function normEmail(e){var x=String(e||"").trim().toLowerCase();return/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(x)?x:null}
+function setLang(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";try{localStorage.setItem("dropByLocale",l)}catch(e){}
+ [].forEach.call(document.querySelectorAll("[data-t]"),function(e){var v=t(e.dataset.t);if(e.hasAttribute("data-html"))e.innerHTML=v;else e.textContent=v});
+ [].forEach.call(document.querySelectorAll(".lang button"),function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});render()}
+[].forEach.call(document.querySelectorAll(".lang button"),function(b){b.addEventListener("click",function(){setLang(b.dataset.l)})});
+function stepsBar(){[].forEach.call(document.querySelectorAll(".steps span"),function(s,i){s.classList.toggle("on",i<S.step)})}
+var ICAM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+function upTile(k,title,sub){var f=F[k];return '<label class="up'+(f?" has":"")+'" data-k="'+k+'">'+(f?'<img class="pv" alt="" src="'+f.url+'"><span class="cap">'+esc(title)+" · "+esc(t("change"))+'</span>':ICAM+'<b>'+esc(title)+'</b><small>'+esc(sub)+'</small>')+'<input type="file" accept="image/*" aria-label="'+esc(title)+'"></label>'}
+function render(){stepsBar();clearInterval(S.timer);
+ if(S.step===1){view.innerHTML='<div class="rise"><h2>'+esc(t("s1"))+'</h2><p class="sub">'+esc(t("s1d"))+'</p><form id="fm" novalidate><div class="grid">'+
+  '<div class="f full" data-f="name"><label class="l" for="i-name">'+esc(t("name"))+'</label><input id="i-name" type="text" autocomplete="name" maxlength="80" value="'+esc(F.name)+'"><span class="hint"></span></div>'+
+  '<div class="f" data-f="phone"><label class="l" for="i-phone">'+esc(t("phone"))+'</label><input id="i-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" dir="ltr" value="'+esc(F.phone)+'"><span class="hint"></span></div>'+
+  '<div class="f" data-f="campus"><label class="l" for="i-campus">'+esc(t("campus"))+'</label><select id="i-campus"><option>Sidi Amar</option><option>El Bouni</option></select></div>'+
+  '<div class="f full" data-f="email"><label class="l" for="i-email">'+esc(t("email"))+' <small>'+esc(t("emailH"))+'</small></label><input id="i-email" type="email" inputmode="email" autocomplete="email" dir="ltr" placeholder="prenom@gmail.com" value="'+esc(F.email)+'"><span class="hint"></span></div>'+
+  '<div class="f" data-f="car"><label class="l" for="i-car">'+esc(t("car"))+'</label><input id="i-car" type="text" maxlength="60" placeholder="'+esc(t("carP"))+'" value="'+esc(F.car)+'"><span class="hint"></span></div>'+
+  '<div class="f" data-f="plate"><label class="l" for="i-plate">'+esc(t("plate"))+' <small>'+esc(t("plateH"))+'</small></label><input id="i-plate" type="text" maxlength="20" dir="ltr" placeholder="12345 120 23" value="'+esc(F.plate)+'"></div>'+
+  '<div class="f full"><div class="ups"><div class="f" data-f="lic">'+upTile("lic",t("lic"),t("licS"))+'<span class="hint"></span></div><div class="f" data-f="sid">'+upTile("sid",t("sid"),t("sidS"))+'<span class="hint"></span></div></div></div>'+
+  '<label class="chk f full" data-f="c1"><input type="checkbox" id="i-c1"'+(F.c1?" checked":"")+'><span>'+esc(t("c1"))+'</span></label>'+
+  '<label class="chk f full" data-f="c2"><input type="checkbox" id="i-c2"'+(F.c2?" checked":"")+'><span>'+t("c2")+'</span></label>'+
+  '</div><div style="height:20px"></div><button class="btn" type="submit">'+esc(t("go"))+'</button><div id="err"></div></form></div>';
+  $("#i-campus").value=F.campus;
+  ["name","phone","email","car","plate"].forEach(function(k){$("#i-"+k).addEventListener("input",function(e){F[k]=e.target.value;clr(k)})});
+  $("#i-campus").addEventListener("change",function(e){F.campus=e.target.value});
+  ["c1","c2"].forEach(function(k){$("#i-"+k).addEventListener("change",function(e){F[k]=e.target.checked;clr(k)})});
+  [].forEach.call(view.querySelectorAll(".up input"),function(inp){inp.addEventListener("change",function(){var k=inp.closest(".up").dataset.k,f=inp.files&&inp.files[0];if(!f)return;
+   if(f.size>15e6){bad(k,t("eBig"));return}
+   if(F[k]&&F[k].url)URL.revokeObjectURL(F[k].url);F[k]={file:f,url:URL.createObjectURL(f)};
+   render()})});
+  $("#fm").addEventListener("submit",function(e){e.preventDefault();send()});
+ } else if(S.step===2){view.innerHTML='<div class="rise"><h2>'+esc(t("s2"))+'</h2><p class="sub">'+esc(t("s2d"))+' <b dir="ltr">'+esc(normEmail(F.email))+'</b></p>'+
+  '<div class="pin">'+[0,1,2,3,4,5].map(function(i){return'<input type="text" inputmode="numeric" maxlength="1" autocomplete="'+(i?"off":"one-time-code")+'" aria-label="'+(i+1)+'">'}).join("")+'</div>'+
+  '<button class="btn" type="button" id="vf">'+esc(t("verify"))+'</button><div id="err"></div><p class="note">'+esc(t("spam"))+'</p>'+
+  '<div style="display:grid;gap:10px;margin-top:16px"><button class="btn ghost" type="button" id="rs"></button><button class="btn ghost" type="button" id="bk">'+esc(t("back"))+'</button></div></div>';
+  var ins=[].slice.call(view.querySelectorAll(".pin input"));
+  ins.forEach(function(inp,i){inp.addEventListener("input",function(){var v=inp.value.replace(/\D/g,"");if(v.length>1){v.split("").slice(0,6-i).forEach(function(c,j){ins[i+j].value=c});ins[Math.min(5,i+v.length-1)].focus()}else{inp.value=v;if(v&&i<5)ins[i+1].focus()}if(code().length===6)verify()});
+   inp.addEventListener("keydown",function(e){if(e.key==="Backspace"&&!inp.value&&i)ins[i-1].focus()})});
+  ins[0].focus();
+  function code(){return ins.map(function(x){return x.value}).join("")}
+  $("#vf").addEventListener("click",verify);
+  $("#bk").addEventListener("click",function(){S.step=1;render()});
+  var rs=$("#rs");function tick(){var n=Math.ceil((S.cool-Date.now())/1000);rs.disabled=n>0;rs.textContent=n>0?t("resendIn")+" "+n+" s":t("resend")}tick();S.timer=setInterval(tick,1000);
+  rs.addEventListener("click",function(){if(!rs.disabled)send(true)});
+  S.code=code;
+ } else if(S.step===3){view.innerHTML='<div class="rise"><h2>'+esc(t("s3"))+'</h2><div class="prog"><i id="pg"></i></div><p class="sub" id="pgt"></p><div id="err"></div></div>';
+ } else {var ok='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+  view.innerHTML='<div class="done rise"><div class="ok">'+ok+'</div><h2>'+esc(t("dn"))+'</h2>'+(S.status==="approved"?'<p>'+esc(t("dnA"))+'</p>':'<p>'+esc(t("dnd"))+' <b dir="ltr">'+esc(normPhone(F.phone)||F.phone)+'</b>.</p>')+'<p>'+esc(t("dn2"))+' <b dir="ltr">'+esc(normEmail(F.email))+'</b></p><div style="height:8px"></div><a class="btn ghost" href="/" style="text-decoration:none">'+esc(t("home"))+'</a></div>'}
+}
+function clr(k){var w=view.querySelector('[data-f="'+k+'"]');if(w){w.classList.remove("bad");var h=w.querySelector(".hint");if(h)h.textContent=""}}
+function bad(k,m){var w=view.querySelector('[data-f="'+k+'"]');if(!w)return;w.classList.add("bad");var h=w.querySelector(".hint");if(h)h.textContent=m}
+function err(m){var e=$("#err");if(e)e.innerHTML=m?'<p class="err">'+esc(m)+'</p>':""}
+function busy(b,btn){S.busy=b;var x=btn||view.querySelector(".btn:not(.ghost)");if(!x)return;x.disabled=b;if(b){x.dataset.l=x.innerHTML;x.innerHTML='<span class="spin"></span>'}else if(x.dataset.l)x.innerHTML=x.dataset.l}
+function mapErr(m){m=String(m||"");if(/phone already used|Database error saving/i.test(m))return t("eUsed");if(/rate|seconds|429/i.test(m))return t("eRate");if(/role not allowed|admins cannot/i.test(m))return t("eRole");if(/suspended/i.test(m))return t("eSusp");if(/token|expired|invalid/i.test(m))return t("eCode");return t("eNet")}
+function validate(){var ok=true,first=null;function no(k,m){ok=false;bad(k,m);first=first||k}
+ var n=F.name.trim().replace(/\s+/g," ");if(n.length<3||n.indexOf(" ")<0||/[0-9@<>{}]/.test(n))no("name",t("eName"));
+ if(!normPhone(F.phone))no("phone",t("ePhone"));if(!normEmail(F.email))no("email",t("eEmail"));if(F.car.trim().length<2)no("car",t("eCar"));
+ if(!F.lic)no("lic",t("eLic"));if(!F.sid)no("sid",t("eSid"));if(!F.c1||!F.c2){if(!F.c1)no("c1","");if(!F.c2)no("c2","");err(t("eChk"))}
+ if(first){var el=view.querySelector('[data-f="'+first+'"]');el&&el.scrollIntoView({block:"center",behavior:"smooth"})}return ok}
+async function send(again){if(S.busy)return;if(!again){err("");if(!validate())return}
+ busy(true,again?$("#rs"):null);
+ try{var r=await fetch(SB.url+"/auth/v1/otp",{method:"POST",headers:{apikey:SB.key,"Content-Type":"application/json"},body:JSON.stringify({email:normEmail(F.email),create_user:true,data:{role:"courier",full_name:F.name.trim().replace(/\s+/g," ").slice(0,100),phone:normPhone(F.phone),campus:F.campus}})});
+  if(!r.ok){var j={};try{j=await r.json()}catch(e){}throw new Error(j.msg||j.message||j.error_description||("HTTP "+r.status))}
+  S.cool=Date.now()+60000;if(!again){S.busy=false;S.step=2;render()}else{busy(false,$("#rs"))}
+ }catch(e){busy(false,again?$("#rs"):null);err(mapErr(e.message))}}
+async function verify(){if(S.busy)return;var c=S.code?S.code():"";if(c.length!==6){err(t("eCode"));return}err("");busy(true,$("#vf"));
+ try{var r=await fetch(SB.url+"/auth/v1/verify",{method:"POST",headers:{apikey:SB.key,"Content-Type":"application/json"},body:JSON.stringify({type:"email",email:normEmail(F.email),token:c})});
+  var j=await r.json().catch(function(){return{}});if(!r.ok||!j.access_token)throw new Error(j.msg||j.error_description||"invalid token");
+  S.sess=j;S.step=3;render();upload()}catch(e){busy(false,$("#vf"));err(mapErr(e.message))}}
+/* photos: resized to 2000 px JPEG in the browser (smaller, faster); HEIC that the browser can't read is sent as is */
+async function shrink(f){try{var b=await createImageBitmap(f),k=Math.min(1,2000/Math.max(b.width,b.height)),c=document.createElement("canvas");c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext("2d").drawImage(b,0,0,c.width,c.height);
+ var o=await new Promise(function(res){c.toBlob(res,"image/jpeg",.86)});if(o)return{blob:o,ext:"jpg",type:"image/jpeg"}}catch(e){}
+ var ty=(f.type||"").toLowerCase(),ext=/png/.test(ty)?"png":/webp/.test(ty)?"webp":/heic/.test(ty)||/\.heic$/i.test(f.name)?"heic":/heif/.test(ty)?"heif":"jpg";
+ if(f.size>6e6)throw new Error("big");return{blob:f,ext:ext,type:ty||"image/"+ext}}
+async function upload(){var uid=S.sess.user.id,tk=S.sess.access_token,pg=$("#pg"),pt=$("#pgt");
+ function prog(p,m){pg.style.width=p+"%";pt.textContent=m}
+ try{var paths={};var items=[["lic","licence",t("up1"),20],["sid","student-id",t("up2"),55]];
+  for(var i=0;i<items.length;i++){var it=items[i];prog(it[3],it[2]);var im=await shrink(F[it[0]].file),path=uid+"/"+it[1]+"-"+Date.now()+"."+im.ext;
+   var u=await fetch(SB.url+"/storage/v1/object/courier-ids/"+path,{method:"POST",headers:{apikey:SB.key,Authorization:"Bearer "+tk,"Content-Type":im.type,"x-upsert":"true"},body:im.blob});
+   if(!u.ok)throw new Error("upload "+u.status);paths[it[0]]=path}
+  prog(85,t("up3"));
+  var r=await fetch(SB.url+"/rest/v1/rpc/courier_apply",{method:"POST",headers:{apikey:SB.key,Authorization:"Bearer "+tk,"Content-Type":"application/json"},
+   body:JSON.stringify({p_full_name:F.name.trim().replace(/\s+/g," "),p_car_model:F.car.trim(),p_car_plate:F.plate.trim(),p_licence_path:paths.lic,p_id_path:paths.sid})});
+  var j=await r.json().catch(function(){return null});if(!r.ok)throw new Error((j&&(j.message||j.msg))||"rpc "+r.status);
+  S.status=j;prog(100,"");S.step=4;render();
+ }catch(e){var m=/big/.test(e.message)?t("eBig"):/upload/.test(e.message)?t("eUp"):mapErr(e.message);
+  view.querySelector("#err").innerHTML='<p class="err">'+esc(m)+'</p><div style="height:12px"></div><button class="btn" type="button" id="rt">'+esc(t("verify"))+'</button>';
+  $("#rt").addEventListener("click",function(){render();upload()})}}
+setLang(L);
+})();
+</script>
+</body>
+</html>
